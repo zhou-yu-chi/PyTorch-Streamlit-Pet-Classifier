@@ -1,0 +1,48 @@
+﻿Python 版本：
+---------------------------------------------------------------------
+Python 3.12.4  
+
+
+主要套件版本：
+---------------------------------------------------------------------
+torch: 2.5.1+cpu
+torchvision: 0.20.1+cpu
+numpy: 1.26.4
+Pillow: 10.3.0
+matplotlib:3.8.4
+
+
+模型設定:
+---------------------------------------------------------------------
+模型：MobileNetV3 Small
+優化器設定：
+Optimizer：SGD
+learning_rate：0.001
+momentum：0.9
+訓練週期：
+Epochs：10
+損失函數：CrossEntropyLoss
+
+
+
+
+硬體：
+---------------------------------------------------------------------
+CPU:Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz
+GPU:Intel(R) UHD Graphics 
+
+
+
+
+資料夾結構：
+---------------------------------------------------------------------
+.
+├── mobilenet_v3_small-SGD-10.py                      ← 主程式碼
+├── mobilenet_v3_small-SGD-10.ipynb                 ← 主程式碼(ipynb版本)
+├── model_ft.pt             ← 訓練完儲存的模型
+├── env_description.txt      ← 環境說明文件
+├── data/                   ← 訓練與測試圖片
+├──├── train/
+├──├──  test/
+├──├── predict/                 ← 預測用原始圖片資料夾
+├── prediction_results/      ← 儲存預測圖片
